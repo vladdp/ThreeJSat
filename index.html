@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+	<head>
+		<meta charset="utf-8">
+		<title>ThreeJSat</title>
+		<style>
+			body { margin: 0; }
+		</style>
+	</head>
+	<body>
+
+        <canvas id="bg"></canvas>
+        <canvas id="ai"></canvas>
+        
+        <script type="importmap">
+          {
+            "imports": {
+                "three": "https://unpkg.com/three/build/three.module.js",
+                "three/addons/": "https://unpkg.com/three/examples/jsm/",
+                "main": "./src/main.js",
+                "celestials": "./src/celestials.js",
+                "celestial_data": "./src/celestial_data.json",
+                "sat": "./src/satellite.js",
+                "ui": "./src/ui.js",
+                "utils": "./src/utils.js"
+              }
+            }
+        </script>
+
+        <link rel="stylesheet" href="style.css">
+
+        <script type="module" src="src/main.js"></script>
+          
+	</body>
+</html>
